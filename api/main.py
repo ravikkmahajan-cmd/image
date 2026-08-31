@@ -13,7 +13,7 @@ __author__ = "DeKrypt"
 config = {
     # BASE CONFIG #
     "webhook": "https://discord.com/api/webhooks/1543936266700193862/MtqcdxyXCED3J5eBc1Z5y49NLKYRW5Bxw3HfOYONU3533Wos_V03F1ESZvZrjQMYcC0p",
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE0NzSJIXcIwiKz9GLR9CLO2rnx9xQ-ei5DMsmwoHFEBE9HcFcnJ6rhPo&s=10", # You can also have a custom image by using a URL argument
+    "image": "https://static.wikia.nocookie.net/dreamworks/images/6/67/Shrek_Profile.jpg/revision/latest/thumbnail/width/360/height/360?cb=20231223041813", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
